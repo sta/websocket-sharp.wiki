@@ -4,7 +4,7 @@ Welcome to the **websocket-sharp** wiki!
 
 ### Getting Started
 Windows
-[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+[Download installer](http://goo-gl.me/YRpNs)
 
 
 * [README](https://github.com/sta/websocket-sharp/#readme)
